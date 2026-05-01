@@ -1,0 +1,7 @@
+npm init -y
+
+npm install express cors mongoose
+
+npm install multer
+
+npm install socket.io
